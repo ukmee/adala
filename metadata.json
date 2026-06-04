@@ -1,0 +1,6 @@
+{
+  "name": "عدالتك - Adalatck",
+  "description": "منصة رقمية ذكية تربطك بالمحامين وتساعدك على فهم قوانينك",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

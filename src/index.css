@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B3A6B;
+  --color-secondary: #0D7377;
+  --color-accent: #F4A827;
+  --color-background: #F4F6F9;
+  --color-surface: #FFFFFF;
+  --color-dark: #0A1128;
+
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  
+  --animate-fade-in-up: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  
+  --keyframes-fadeInUp: {
+    '0%': { opacity: '0', transform: 'translateY(30px)' },
+    '100%': { opacity: '1', transform: 'translateY(0)' },
+  };
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  }
+  .material-symbols-outlined.filled {
+    font-variation-settings: 'FILL' 1;
+  }
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+}
